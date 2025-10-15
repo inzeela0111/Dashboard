@@ -1,0 +1,707 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        /* border: 1px solid red; */
+}
+body{
+    height: 100vh;
+    width: 98vw;
+    font-family: sans-serif;
+}
+.container{
+    height: 125%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 18% 1fr;
+    grid-template-rows: 100%;
+    grid-template-areas: "aside main";
+
+}
+/* aside..................................................................... */
+aside{
+    grid-area: aside;
+    /* width: 100%; */
+    /* background-color:white; */
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    padding: 20px;
+    padding-left: 15px;
+     color: rgb(129, 128, 128);
+     position: fixed;
+}
+#dasher h3{
+        color: #00A76F;
+        font-weight: 700;
+        font-size: 25px;
+        padding-bottom: 5px;
+        dispay: flex;
+        gap: 10px;
+        /* border: 4px solid red; */
+ } 
+ #dasher{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    i{
+        margin-left: 80px;
+    }
+ }
+ aside ul li{
+    height: 40px;
+    width: 220px;
+    padding-top: 8px;
+    margin-bottom: 8px;
+    padding-left:10px ;
+    /* border: 2px solid red; */
+    font-size: 15px;
+    cursor: pointer;
+ }
+ #project{
+        margin-top: 20px;
+        /* border: 1px solid black; */
+        background-color: #b5fde5;
+        border-radius: 10px;
+    }
+aside ul i{
+ margin-right: 8px;
+ /* border: 2px solid red; */
+}
+#pages{
+    height:35px ;
+    width: 200px;
+    /* border: 1px solid red; */
+    margin-top: 20px;
+    cursor: pointer;
+    i{
+      padding-left: 5px;
+      font-size: 17px;
+    }
+    select{
+     height: 33px;
+     width: 168px;
+     border: none;
+     color:rgb(129, 128, 128) ;
+    }
+}
+#pages:hover{
+   border-radius: 10px;
+   background-color:aliceblue;
+   select{
+    background-color:aliceblue;
+    color: black;
+   }
+   i{
+    color: black;
+   }
+}
+#avatar{
+    height: 160px;
+    width:200px;
+    /* border: 1px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    img{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+    }
+    h5{
+        color:rgb(128, 126, 126) ;
+        font-size: 14px;
+        font-weight: 530;
+      }
+}
+
+/* main start......................................................... */
+
+main{
+    grid-area: main;
+    /* width: 100%; */
+    border-left:1px dashed rgb(129, 128, 128);
+    display: grid;
+    grid-template-columns: 1fr 40%;
+    grid-template-rows: 6% 21% 73%;
+    grid-template-areas: 
+    "header header"
+    "cards cards"
+    "end end";
+}
+header{
+   grid-area: header;
+   width: 100%;
+   background-color: rgb(255, 255, 255);
+   padding-left: 15px;
+   position: sticky;
+   top: 0;
+    p{
+        margin: 10px;
+    }
+    i{
+        font-size: 12px;
+        padding-top: 10px;
+        cursor: pointer;
+    }
+}
+ #header-end{
+        height: 55px;
+        width: 170px;
+        position: absolute;
+        right: 15px;
+        top: 3px;
+        /* border: 1px solid black; */
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        div{
+            height: 40px;
+            width: 70px;
+            padding: 4px;
+            padding-left: 8px;
+            margin-bottom:10px ;
+            border: 1px solid rgb(199, 196, 196);
+            border-radius: 7px;
+            cursor: pointer;
+            i{
+                font-size: 15px;
+            }
+            b{
+                font-size: 13px;
+                padding-left: 5px;
+            }
+        }
+        div:hover{
+           background-color:#F4F6F8;
+        }
+        span i{
+        height: 35px;
+        width: 35px;
+        font-size: 17px;
+        text-align: center;
+        padding-bottom: 10px;
+        cursor: pointer;
+        margin-bottom: 10px;
+        /* border: 1px solid red; */
+       }
+       span i:hover{
+        border-radius: 50%;
+        background-color:#F4F6F8;
+        color: black;
+       }
+    
+        img{
+            height: 35px;
+            width: 35px;
+            border-radius: 50%;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+}
+ 
+/* cards.................................................. */
+#cards{
+    grid-area: cards;
+    width: 100%;
+    /* height:100%; */
+    background-color: white;
+    padding-left: 12px;
+    padding-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.card1{
+    height: 140px;
+    width: 250px;
+    /* border: 1px solid red; */
+    border-radius: 20px;
+    margin: 10px;
+    background: #FFF;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(235, 254, 235, 1) 50%, rgba(227, 253, 226, 1) 100%);
+    box-shadow: 1px 1px 11px 1px rgb(235, 230, 230);
+    #c1{
+        height: 30px;
+        width: auto;
+        /* border: 1px solid blue; */
+        p{
+            padding: 10px;
+        }
+        i{
+            margin-left: 100px;
+        }
+    }
+    #c11{
+        height: 90px;
+        width: auto;
+        /* border: 1px solid rgb(0, 0, 0); */
+        margin: 10px;
+        h1{
+            font-size: 50px;
+        }
+    }
+}
+.card2{
+    height: 140px;
+    width: 250px;
+    /* border: 1px solid red; */
+    border-radius: 20px;
+    margin: 10px;
+    background: #FFF;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(241, 255, 252, 1) 50%, rgba(220, 254, 248, 1) 100%);
+    box-shadow: 1px 1px 11px 1px rgb(235, 230, 230);
+    #c2{
+        height: 30px;
+        width: auto;
+        p{
+            padding: 10px;
+        }
+        i{
+            margin-left: 150px;
+        }
+    }
+    #c22{
+        height: 90px;
+        width: auto;
+        /* border: 1px solid rgb(0, 0, 0); */
+        margin: 10px;
+        h1{
+            font-size: 50px;    
+        }
+    }
+}
+.card3{
+    height: 140px;
+    width: 250px;
+    /* border: 1px solid red; */
+    border-radius: 20px;
+    margin: 10px;
+    background: #FFF;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(242, 254, 241, 1) 50%, rgba(227, 253, 226, 1) 100%);
+    box-shadow: 1px 1px 11px 1px rgb(235, 230, 230);
+    #c3{
+        height: 30px;
+        width: auto;
+        p{
+            padding: 10px;
+        }
+        i{
+            margin-left: 90px;
+            padding-left: 35px;
+        }
+    }
+    #c33{
+        height: 90px;
+        width: auto;
+        /* border: 1px solid rgb(0, 0, 0); */
+        margin: 10px;
+        h1{
+            font-size: 50px;
+        }
+    }
+}
+.card4{
+    height: 140px;
+    width: 250px;
+    /* border: 1px solid red; */
+    border-radius: 20px;
+    margin: 10px;
+    background: #FFF;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 252, 241, 1) 50%, rgba(255, 249, 224, 1) 100%);
+    box-shadow: 1px 1px 11px 1px rgb(235, 230, 230); 
+    #c4{
+        height: 30px;
+        width: auto;
+        /* border: 1px solid blue; */
+        p{
+            padding: 10px;
+        }
+        i{
+            margin-left: 100px;
+        }
+    }
+    #c44{
+        height: 90px;
+        width: auto;
+        /* border: 1px solid rgb(0, 0, 0); */
+        margin: 10px;
+        h1{
+            font-size: 50px;
+        }
+    }
+}
+
+/* end part............................................................. */
+#end{
+    grid-area: end;
+    height: 500px;
+    font-family: sans-serif;
+    /* background-color: blue; */
+    /* border:  3px solid red; */
+    display: grid;
+    grid-template-columns: 65% 35%;
+    grid-template-rows: 75% 200px;
+    grid-template-areas: 
+    "table task"
+    "table AI";
+}
+.active{
+    height: 570px;
+    width: 95%;
+    /* border: 1px solid rgb(129, 128, 128) ; */
+    border-radius:20px;
+    margin: 10px;
+    margin-left: 20px;
+    padding: 0px;
+    background-color:white;
+    box-shadow: 1px 1px 11px 1px rgb(235, 230, 230);
+    h3{
+        width: 100%;
+        height: 35px;
+        /* border: 1px solid red; */
+        margin: 20px;
+        padding-top: 10px;
+    }
+}
+
+/* table...................................................................... */
+table{
+    grid-area: table;
+    width: 100%;
+    height: 492px;
+    color: #686a6b;
+    /* border: 3px solid rgb(26, 199, 55); */
+    border-collapse: collapse;
+    text-align: center;
+}
+
+ /*   table colors.......................................... */
+
+.color1{
+    height: 20px;
+    width: 100px;
+    /* border: 1px solid black; */
+    border-radius: 5px;
+    margin-left: 50px;
+    /* padding-top: px; */
+    background-color: #CAFDF5;
+    color: #137AA2;
+}
+
+.color2{
+    height: 20px;
+    width: 100px;
+    /* border: 1px solid black; */
+    border-radius: 5px;
+    margin-left: 50px;
+    /* padding-top: px; */
+    background-color: #FFE9D5;
+    color:#B7202A;
+}
+.color3{
+    height: 20px;
+    width: 100px;
+    /* border: 1px solid black; */
+    border-radius: 5px;
+    margin-left: 50px;
+    /* padding-top: px; */
+    background-color:#FFF5CC;
+    color: #BE6E00;
+}
+.color4{
+    height: 20px;
+    width: 100px;
+    /* border: 1px solid black; */
+    border-radius: 5px;
+    margin-left: 50px;
+    /* padding-top: px; */
+    background-color: #CAFDF5;
+    color: #BE6E00;
+}
+.color5{
+    height: 20px;
+    width: 100px;
+    /* border: 1px solid black; */
+    border-radius: 5px;
+    margin-left: 50px;
+    /* padding-top: px; */
+    background-color:#C8FAD6;
+    color: #007C75;
+}
+
+/* table design.................................................... */
+.design1{
+    height: 5px;
+    width: 35px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    margin-left:27px;
+    margin-top: 5px;
+    background-color: #DDE1E6;
+    div{
+        height: 5px;
+        width: 25px;
+        /* border: 1px solid red; */
+        border-radius: 10px 0px 0px 10px;
+        background-color:#00B8D9;
+    }
+}
+.design2{
+    height: 5px;
+    width: 35px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    margin-left:27px;
+    margin-top: 5px;
+    background-color: #DDE1E6;
+    div{
+        height: 5px;
+        width: 9px;
+        /* border: 1px solid red; */
+        border-radius: 10px 0px 0px 10px;
+        background-color:#FF5630 ;
+    }
+}
+.design3{
+    height: 5px;
+    width: 35px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    margin-left:27px;
+    margin-top: 5px;
+    background-color: #DDE1E6;
+    div{
+        height: 5px;
+        width: 17px;
+        /* border: 1px solid red; */
+        border-radius: 10px 0px 0px 10px;
+        background-color:#FFAB00;
+    }
+}
+.design4{
+    height: 5px;
+    width: 35px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    margin-left:27px;
+    margin-top: 5px;
+    background-color: #DDE1E6;
+    div{
+        height: 5px;
+        width: 31px;
+        /* border: 1px solid red; */
+        border-radius: 10px 0px 0px 10px;
+        background-color:#00B8D9;
+    }
+}
+.design5{
+    height: 5px;
+    width: 35px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    margin-left:27px;
+    margin-top: 5px;
+    background-color:#00A76F;
+}
+.tend{
+    padding-bottom: 10px;
+    color: #008659;
+    text-decoration: underline;
+}
+
+/* task................................................................... */
+#task{
+    grid-area: task;
+    /* border: 1px solid red; */
+    border-radius: 20px;
+    box-shadow: 1px 1px 11px 1px rgb(235, 230, 230);
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+    h4{
+       font-size: 18px;
+    }
+    h1{
+        font-size: 34px;
+        padding-top: 20px;
+        /* border: 1px solid red; */
+    }
+}
+#task ul{
+    height: 60px;
+    width: auto;
+    margin-top: 5px;
+    padding-top: 20px;
+      /* border: 1px solid blue; */
+     display: flex;
+     align-items: center;
+     gap: 10px;     
+      #li1{
+        width: 40px;
+        border-top:3px solid #61F3F3;
+        border-radius: 1.9px;
+        padding-top: 10px;
+        padding-bottom: 20px;
+       
+     }
+     #li2{
+        width: 100px;
+        border-top: 3px solid #77ED8B;
+        border-radius: 1.9px;
+        padding-top: 10px;
+        padding-bottom: 20px;
+     }
+     #li3{
+        width: 170px;
+        border-top: 3px solid #FFAC82;
+        border-radius: 1.9px;
+        padding-top: 10px;
+        padding-bottom: 20px;
+     }
+}
+.task-card{
+    height: 170px;
+    width: auto;
+    /* border: 1px solid red; */
+    border-radius: 15px;
+    background-color: #F9FAFB;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#one{
+      height: 150px;
+      width: 80px;
+      /* border: 1px solid black; */
+      border-radius: 13px;
+      background-color: white;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      flex-direction: column;
+      i{
+        font-size: 10px;
+        margin-left:5px;
+        /* border: 1px solid red; */
+      }
+       #check1{
+          height: 50px;
+          width: 50px;
+          /* border: 1px solid blue; */
+          border-radius: 50%;
+          background-color:#CAFDF5;
+       }
+       #right1{
+          height: 25px;
+          width: 25px;
+          border-radius: 50%;
+          border: 2px solid #006C9C;
+          margin: 12px;
+          
+       }
+}
+#two{
+     height: 150px;
+      width: 80px;
+      /* border: 1px solid black; */
+      border-radius: 13px;
+      background-color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      flex-direction: column;
+      i{
+        font-size: 10px;
+        padding: px;
+        margin-left:5px;
+        /* border: 1px solid red; */
+      }
+       #check2{
+          height: 50px;
+          width: 50px;
+          /* border: 1px solid blue; */
+          border-radius: 50%;
+          background-color:#D3FCD2;
+          margin-top: 5px;
+       }
+       #right2{
+           height: 25px;
+          width: 25px;
+          border-radius: 50%;
+          border: 2px solid #118D57;
+          margin: 12px;
+          
+       }
+}
+#three{
+     height: 150px;
+      width: 80px;
+      /* border: 1px solid black; */
+      border-radius: 13px;
+      background-color: white;
+      display: flex;
+      align-items: center;
+      justify-content:space-evenly;
+      flex-direction: column;
+      i{
+        font-size: 10px;
+        padding: px;
+        margin-left:5px;
+        /* border: 1px solid red; */
+      }
+       #check3{
+          height: 50px;
+          width: 50px;
+          /* border: 1px solid blue; */
+          border-radius: 50%;
+          background-color:#FFE9D5;
+          margin-top: 5px;
+       }
+       #right3{
+           height: 25px;
+          width: 25px;
+          border-radius: 50%;
+          border: 2px dashed #B71D18;
+          margin: 12px;
+          
+       }
+}
+/* AI.............................................................. */
+#AI{
+    grid-area: AI;
+    width: auto;
+    /* border: 1px solid yellow; */
+    background: #0090B7;
+    background: linear-gradient(90deg, rgba(0, 144, 183, 1) 0%, rgba(0, 153, 154, 1) 35%, rgba(0, 165, 118, 1) 100%);
+    margin: 10px;
+    padding: 20px;
+    padding-left: 20px;
+    border-radius: 20px;
+    position: relative;
+    h2{
+        color: white;
+    }
+    button{
+        height: 50px;
+        width:90px ;
+        background-color: white;
+        border-radius: 10px;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: rgb(202, 215, 223);
+    }
+    img{
+        height: 150px;
+        width: 150px;
+        position: absolute;
+        right: 15px;
+        top: 20px;
+    }
+   
+}
